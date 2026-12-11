@@ -1,0 +1,439 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title id="pageTitle">Koucha El Baraka | Boulangerie & Pâtisserie Artisanale</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+
+    <!-- Navbar -->
+    <header class="navbar" id="navbar">
+        <a href="#accueil" class="logo">
+            <span class="logo-icon"><i class="fas fa-bread-slice"></i></span>
+            <span id="brandNameText">Koucha <em>El Baraka</em></span>
+        </a>
+
+        <nav class="nav-links" id="navLinks">
+            <a href="#accueil" class="nav-link active">Accueil</a>
+            <a href="#produits" class="nav-link">Produits</a>
+            <a href="#savoir-faire" class="nav-link">Savoir-Faire</a>
+            <a href="#contact" class="nav-link">Contact</a>
+        </nav>
+
+        <div class="nav-actions">
+            <button class="admin-btn" id="openAdminBtn" title="Espace Admin">
+                <i class="fas fa-user-shield"></i>
+                <span>Admin</span>
+            </button>
+
+            <button class="cart-btn" id="openCartBtn" aria-label="Ouvrir le panier">
+                <i class="fas fa-shopping-bag"></i>
+                <span class="cart-count" id="cartCount">0</span>
+            </button>
+
+            <button class="menu-toggle" id="mobileMenuBtn" aria-label="Menu">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="accueil">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <div class="hero-badge">
+                <i class="fas fa-fire-flame-curved"></i> Cuit au four traditionnel chaque matin
+            </div>
+            <h1>Le vrai goût du pain chaud, <span>sans compromis</span></h1>
+            <p>Khobz tabouna, baguettes croustillantes, viennoiseries pur beurre et douceurs artisanales préparées avec passion dès l'aube.</p>
+            <div class="hero-buttons">
+                <a href="#produits" class="btn btn-primary">
+                    Découvrir la carte <i class="fas fa-arrow-down"></i>
+                </a>
+                <button class="btn btn-glass" id="heroAdminBtn">
+                    <i class="fas fa-sliders"></i> Gérer la boutique
+                </button>
+            </div>
+
+            <div class="hero-stats">
+                <div class="stat-item">
+                    <strong>+20 ans</strong>
+                    <span>D'expérience</span>
+                </div>
+                <div class="stat-divider"></div>
+                <div class="stat-item">
+                    <strong>100%</strong>
+                    <span>Naturel & frais</span>
+                </div>
+                <div class="stat-divider"></div>
+                <div class="stat-item">
+                    <strong>7j / 7</strong>
+                    <span>Dès 05h30</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Products Section -->
+    <section class="products-section" id="produits">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Notre Carte</span>
+                <h2>Fraîcheur qui sort du four</h2>
+                <p>Choisissez vos produits préférés et composez votre commande en quelques clics.</p>
+            </div>
+
+            <div class="catalog-toolbar">
+                <div class="filter-buttons" id="filterButtons">
+                    <button class="filter-btn active" data-filter="all">Tout voir</button>
+                    <button class="filter-btn" data-filter="pain">Pains</button>
+                    <button class="filter-btn" data-filter="viennoiserie">Viennoiseries</button>
+                    <button class="filter-btn" data-filter="patisserie">Pâtisseries</button>
+                </div>
+
+                <div class="search-box">
+                    <i class="fas fa-search"></i>
+                    <input type="text" id="searchInput" placeholder="Rechercher un produit...">
+                </div>
+            </div>
+
+            <div class="product-grid" id="productGrid"></div>
+        </div>
+    </section>
+
+    <!-- Savoir-Faire Section -->
+    <section class="about-section" id="savoir-faire">
+        <div class="container about-grid">
+            <div class="about-visual">
+                <img src="https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=900&q=80" alt="Boulangerie artisanale">
+                <div class="floating-card">
+                    <i class="fas fa-award"></i>
+                    <div>
+                        <strong>Qualité Artisanale</strong>
+                        <small>Farines & levain sélectionnés</small>
+                    </div>
+                </div>
+            </div>
+
+            <div class="about-content">
+                <span class="section-tag">Notre Savoir-Faire</span>
+                <h2>L'authenticité d'une vraie koucha, le confort d'aujourd'hui</h2>
+                <p>Chaque journée commence avant le lever du soleil. Nos boulangers et pâtissiers travaillent des pâtes soignées pour offrir une croûte dorée, une mie parfumée et des douceurs équilibrées.</p>
+
+                <div class="perks-list">
+                    <div class="perk">
+                        <i class="fas fa-wheat-awn"></i>
+                        <div>
+                            <h4>Ingrédients sélectionnés</h4>
+                            <p>Farines de qualité, beurre frais et graines naturelles.</p>
+                        </div>
+                    </div>
+                    <div class="perk">
+                        <i class="fas fa-temperature-high"></i>
+                        <div>
+                            <h4>Cuisson régulière</h4>
+                            <p>Des fournées chaudes tout au long de la journée.</p>
+                        </div>
+                    </div>
+                    <div class="perk">
+                        <i class="fas fa-cake-candles"></i>
+                        <div>
+                            <h4>Événements & fêtes</h4>
+                            <p>Commandes sur mesure pour familles, cafés et réceptions.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact-section" id="contact">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Contact & Horaires</span>
+                <h2>Passez nous voir ou réservez</h2>
+                <p>Nous sommes là pour vos commandes quotidiennes et événements spéciaux.</p>
+            </div>
+
+            <div class="contact-card">
+                <div class="contact-details">
+                    <div class="detail-box">
+                        <i class="fas fa-location-dot"></i>
+                        <div>
+                            <h4>Adresse</h4>
+                            <p id="displayAddress">Avenue Habib Bourguiba, Centre-Ville</p>
+                        </div>
+                    </div>
+                    <div class="detail-box">
+                        <i class="fas fa-clock"></i>
+                        <div>
+                            <h4>Horaires</h4>
+                            <p id="displayHours">Tous les jours : 05h30 – 21h00</p>
+                        </div>
+                    </div>
+                    <div class="detail-box">
+                        <i class="fas fa-phone-volume"></i>
+                        <div>
+                            <h4>Téléphone / WhatsApp</h4>
+                            <p id="displayPhone">+216 20 000 000</p>
+                        </div>
+                    </div>
+                </div>
+
+                <form class="special-order-form" id="specialOrderForm">
+                    <h3>Demande de commande spéciale</h3>
+                    <div class="form-row">
+                        <input type="text" id="clientName" placeholder="Votre nom" required>
+                        <input type="tel" id="clientPhone" placeholder="Téléphone" required>
+                    </div>
+                    <textarea id="clientNotes" rows="4" placeholder="Ex: 30 baguettes, 2 plateaux de gâteaux pour samedi matin..." required></textarea>
+                    <button type="submit" class="btn btn-primary btn-full">
+                        Envoyer la demande <i class="fas fa-paper-plane"></i>
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-content">
+            <p>&copy; <span id="year"></span> <strong id="footerBrand">Koucha El Baraka</strong>. Tous droits réservés.</p>
+            <button class="footer-link-btn" id="footerAdminBtn">Accès Administration</button>
+        </div>
+    </footer>
+
+    <!-- Cart Drawer -->
+    <div class="overlay" id="cartOverlay"></div>
+    <aside class="cart-drawer" id="cartDrawer">
+        <div class="drawer-header">
+            <h3><i class="fas fa-shopping-bag"></i> Mon Panier</h3>
+            <button class="icon-close" id="closeCartBtn" aria-label="Fermer"><i class="fas fa-times"></i></button>
+        </div>
+
+        <div class="drawer-body" id="cartItemsContainer"></div>
+
+        <div class="drawer-footer">
+            <div class="cart-summary-row">
+                <span>Total estimé</span>
+                <strong id="cartTotal">0.000 DT</strong>
+            </div>
+            <button class="btn btn-primary btn-full" id="checkoutBtn">
+                <i class="fab fa-whatsapp"></i> Commander sur WhatsApp
+            </button>
+            <button class="btn btn-ghost btn-full" id="clearCartBtn">Vider le panier</button>
+        </div>
+    </aside>
+
+    <!-- Admin Modal (Login + Dashboard) -->
+    <div class="overlay" id="adminOverlay"></div>
+    <div class="admin-modal" id="adminModal">
+        <div class="admin-topbar">
+            <div class="admin-title">
+                <i class="fas fa-user-shield"></i>
+                <div>
+                    <h3>Espace Administration</h3>
+                    <small id="adminStatusText">Connexion requise</small>
+                </div>
+            </div>
+            <div class="admin-top-actions">
+                <button class="btn btn-sm btn-outline-danger hidden" id="logoutAdminBtn">
+                    <i class="fas fa-right-from-bracket"></i> Déconnexion
+                </button>
+                <button class="icon-close" id="closeAdminBtn" aria-label="Fermer"><i class="fas fa-times"></i></button>
+            </div>
+        </div>
+
+        <!-- Vue Connexion Admin -->
+        <div class="admin-login-view" id="adminLoginView">
+            <div class="login-box">
+                <div class="login-icon"><i class="fas fa-lock"></i></div>
+                <h4>Connexion Gérant</h4>
+                <p>Connectez-vous pour gérer vos produits, prix, stocks et infos de la koucha.</p>
+                <form id="adminLoginForm">
+                    <div class="input-group">
+                        <label>Identifiant</label>
+                        <input type="text" id="adminUserInput" placeholder="admin" required>
+                    </div>
+                    <div class="input-group">
+                        <label>Mot de passe</label>
+                        <input type="password" id="adminPassInput" placeholder="••••" required>
+                    </div>
+                    <p class="login-error" id="loginError"></p>
+                    <button type="submit" class="btn btn-primary btn-full">Se connecter</button>
+                </form>
+                <div class="demo-credentials">
+                    Identifiants par défaut : <code>admin</code> / <code>1234</code>
+                </div>
+            </div>
+        </div>
+
+        <!-- Vue Dashboard Admin -->
+        <div class="admin-dashboard hidden" id="adminDashboard">
+            <!-- KPI Cards -->
+            <div class="kpi-grid">
+                <div class="kpi-card">
+                    <span class="kpi-label">Total Produits</span>
+                    <strong class="kpi-value" id="kpiTotalProducts">0</strong>
+                </div>
+                <div class="kpi-card">
+                    <span class="kpi-label">Disponibles</span>
+                    <strong class="kpi-value text-success" id="kpiAvailableProducts">0</strong>
+                </div>
+                <div class="kpi-card">
+                    <span class="kpi-label">Prix Moyen</span>
+                    <strong class="kpi-value" id="kpiAvgPrice">0.000 DT</strong>
+                </div>
+            </div>
+
+            <!-- Tabs -->
+            <div class="admin-tabs">
+                <button class="admin-tab active" data-tab="tabProducts">
+                    <i class="fas fa-boxes-stacked"></i> Produits & Prix
+                </button>
+                <button class="admin-tab" data-tab="tabSettings">
+                    <i class="fas fa-store"></i> Infos Koucha & Sécurité
+                </button>
+            </div>
+
+            <!-- Tab 1: Produits -->
+            <div class="admin-tab-content active" id="tabProducts">
+                <form class="product-form-card" id="productForm">
+                    <div class="form-card-header">
+                        <h4 id="productFormTitle"><i class="fas fa-plus-circle"></i> Ajouter un nouveau produit</h4>
+                        <button type="button" class="btn btn-sm btn-ghost hidden" id="cancelEditBtn">Annuler</button>
+                    </div>
+
+                    <input type="hidden" id="editProductId">
+
+                    <div class="form-grid-2">
+                        <div class="input-group">
+                            <label>Nom du produit *</label>
+                            <input type="text" id="prodName" placeholder="Ex: Mlaoui chaud" required>
+                        </div>
+                        <div class="input-group">
+                            <label>Catégorie *</label>
+                            <select id="prodCategory" required>
+                                <option value="pain">Pains</option>
+                                <option value="viennoiserie">Viennoiseries</option>
+                                <option value="patisserie">Pâtisseries</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <div class="form-grid-2">
+                        <div class="input-group">
+                            <label>Prix (DT) *</label>
+                            <input type="number" step="0.001" min="0.001" id="prodPrice" placeholder="Ex: 1.500" required>
+                        </div>
+                        <div class="input-group">
+                            <label>Disponibilité</label>
+                            <select id="prodAvailable">
+                                <option value="true">Disponible (En stock)</option>
+                                <option value="false">Rupture / Pas encore prêt</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <div class="input-group">
+                        <label>Lien image (URL ou chemin local)</label>
+                        <input type="text" id="prodImage" placeholder="https://... ou images/pain.jpg">
+                    </div>
+
+                    <div class="input-group">
+                        <label>Description courte *</label>
+                        <input type="text" id="prodDesc" placeholder="Ex: Croustillant, doré et préparé à la commande." required>
+                    </div>
+
+                    <button type="submit" class="btn btn-primary" id="saveProductBtn">
+                        <i class="fas fa-check"></i> Enregistrer le produit
+                    </button>
+                </form>
+
+                <div class="admin-table-wrapper">
+                    <div class="table-header-bar">
+                        <h4>Liste des produits (<span id="adminProdCount">0</span>)</h4>
+                        <button type="button" class="btn btn-sm btn-ghost" id="resetDemoDataBtn">
+                            <i class="fas fa-rotate-left"></i> Réinitialiser défaut
+                        </button>
+                    </div>
+
+                    <div class="table-responsive">
+                        <table class="admin-table">
+                            <thead>
+                                <tr>
+                                    <th>Produit</th>
+                                    <th>Catégorie</th>
+                                    <th>Prix</th>
+                                    <th>État</th>
+                                    <th>Actions</th>
+                                </tr>
+                            </thead>
+                            <tbody id="adminProductsTbody"></tbody>
+                        </table>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Tab 2: Paramètres Koucha & Sécurité -->
+            <div class="admin-tab-content" id="tabSettings">
+                <form class="settings-form-card" id="settingsForm">
+                    <h4>Informations générales de la koucha</h4>
+
+                    <div class="form-grid-2">
+                        <div class="input-group">
+                            <label>Nom de la koucha</label>
+                            <input type="text" id="setBrandName" required>
+                        </div>
+                        <div class="input-group">
+                            <label>Téléphone / WhatsApp (ex: 21620123456)</label>
+                            <input type="text" id="setWhatsapp" required>
+                        </div>
+                    </div>
+
+                    <div class="form-grid-2">
+                        <div class="input-group">
+                            <label>Adresse</label>
+                            <input type="text" id="setAddress" required>
+                        </div>
+                        <div class="input-group">
+                            <label>Horaires d'ouverture</label>
+                            <input type="text" id="setHours" required>
+                        </div>
+                    </div>
+
+                    <hr class="divider">
+                    <h4>Sécurité Admin</h4>
+
+                    <div class="form-grid-2">
+                        <div class="input-group">
+                            <label>Nouvel identifiant Admin</label>
+                            <input type="text" id="setAdminUser" required>
+                        </div>
+                        <div class="input-group">
+                            <label>Nouveau mot de passe Admin</label>
+                            <input type="password" id="setAdminPass" required>
+                        </div>
+                    </div>
+
+                    <button type="submit" class="btn btn-primary">
+                        <i class="fas fa-save"></i> Sauvegarder les paramètres
+                    </button>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <!-- Toast Notification -->
+    <div class="toast" id="toast"></div>
+
+    <script src="../js/script.js"></script>
+</body>
+</html>
